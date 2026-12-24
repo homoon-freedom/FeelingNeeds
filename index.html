@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="apple-touch-icon" sizes="180x180" href="./images/apple-touch-icon.png">
     <title>통합 마음 가이드 & 기록장</title>
     <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -732,14 +733,7 @@ const judgmentData = [
   { name: "불쾌하다", cat: "cat-neg", desc: "무례하거나 공격적인 언행에 기분이 매우 나쁨", sit: "선 넘는 농담을 들을 때", body: "얼굴이 붉어지고 시선을 돌림", aff: "나의 불쾌감을 솔직하고 정중하게 표현하기" },
   { name: "심술궂다", cat: "cat-neg", desc: "상대가 타인을 비꼬거나 괴롭히는 모습에 거부감이 듦", sit: "비아냥거리는 말투를 들을 때", body: "눈매가 날카로워짐", aff: "상대가 사랑받고 싶은 욕구를 거칠게 표현함을 헤아리기" },
   { name: "뻔뻔하다", cat: "cat-neg", desc: "잘못을 저지르고도 수치심을 느끼지 않는 태도에 화가 남", sit: "변명으로 일관할 때", body: "어이없음의 극치로 헛웃음", aff: "상대의 자기 방어 심리를 객관적으로 바라보기" },
-{ 
-  name: "염치없다", 
-  cat: "cat-neg", 
-  desc: "체면이나 수치를 모르고 뻔뻔하게 행동하는 태도에 불쾌함", 
-  sit: "분수에 넘치는 요구를 당연하게 할 때", 
-  body: "가슴이 답답하고 미간이 찌푸려짐", 
-  aff: "나의 기준과 상대의 기대치를 분리하여 평정심 유지" 
-},
+  { name: "염치없다", cat: "cat-neg", desc: "체면이나 수치를 모르고 뻔뻔하게 행동하는 태도에 불쾌함", sit: "분수에 넘치는 요구를 당연하게 할 때", body: "가슴이 답답하고 미간이 찌푸려짐", aff: "나의 기준과 상대의 기대치를 분리하여 평정심 유지" },
   { name: "잔인하다", cat: "cat-neg", desc: "공감이 결여된 태도에 상처받거나 거리감을 느낌", sit: "폭력적이거나 가혹한 모습을 볼 때", body: "몸이 떨리고 공포를 느낌", aff: "즉시 안전한 곳으로 몸을 피하고 보호하기" },
   { name: "음흉하다", cat: "cat-neg", desc: "속을 알 수 없는 행동에 의심과 경계심이 생김", sit: "본심을 숨기는 것 같을 때", body: "상대를 계속 관찰하며 경계함", aff: "신뢰를 쌓기 위한 충분한 시간 갖기" },
   { name: "지루하다", cat: "cat-neg", desc: "상대의 대화나 행동이 너무 무미건조하여 흥미가 없음", sit: "반복적인 이야기가 계속될 때", body: "하품하거나 다른 곳을 쳐다봄", aff: "상황을 전환할 새로운 자극을 스스로 찾기" },
@@ -799,14 +793,14 @@ const emotionsData = [
     { name: "무섭다", cat: "cat-anx", desc: "눈앞의 구체적인 위험이나 공포 대상 앞에서 자신을 보호하려는 방어 기제가 작동한 상태", sit: "천둥번개나 위험 요소를 발견할 때", body: "소름이 돋고식은땀이 흐르며 근육이 경직됨", aff: "나는 안전한 곳에 있습니다. 곧 지나갑니다." },
     { name: "초조하다", cat: "cat-anx", desc: "일이 뜻대로 되지 않거나 기한에 임박하여 마음이 조급하고 애가 타는 상태", sit: "순서를 기다리거나 기한이 임박할 때", body: "다리를 떨거나 손톱을 만지작거리며 자꾸 시계를 봄", aff: "모든 것은 제때 이루어집니다. 나를 믿습니다." },
     {"name": "당혹스럽다","cat": "cat-anx","desc": "예상치 못한 상황이나 질문에 직면하여 어떻게 반응해야 할지 몰라 마음이 갈피를 잡지 못하고 당황스러운 상태","sit": "갑작스러운 상황 변화나 당황스러운 질문을 받았을 때","body": "심장 박동이 빨라지고, 사고가 일시적으로 정지하며, 눈동자가 흔들리고 경직된 표정을 짓게 됨","aff": "예측할 수 없는 순간은 성장의 기회입니다. 지금의 당황스러움을 있는 그대로 받아들이고 천천히 대응합니다."},
-{
-  "name": "무안하다",
-  "cat": "cat-anx",
-  "desc": "예상치 못한 상황이나 타인의 시선 속에서 부끄럽고 어색하여 낯이 뜨거워지고 옴짝달싹하기 어려운 상태",
-  "sit": "예상치 못한 실수를 하거나 민망한 상황에 처해 남들의 시선을 의식하게 되었을 때",
-  "body": "얼굴이나 귀가 화끈거리고, 시선을 어디 두어야 할지 몰라 당황하며 몸이 굳어짐",
-  "aff": "남들 앞에서 쑥스럽고 민망한 순간도 나를 돌아보는 자연스러운 경험입니다. 그 어색함을 가만히 안아주고 숨을 고릅니다."
-},
+    {
+      "name": "무안하다",
+      "cat": "cat-anx",
+      "desc": "예상치 못한 상황이나 타인의 시선 속에서 부끄럽고 어색하여 낯이 뜨거워지고 옴짝달싹하기 어려운 상태",
+      "sit": "예상치 못한 실수를 하거나 민망한 상황에 처해 남들의 시선을 의식하게 되었을 때",
+      "body": "얼굴이나 귀가 화끈거리고, 시선을 어디 두어야 할지 몰라 당황하며 몸이 굳어짐",
+      "aff": "남들 앞에서 쑥스럽고 민망한 순간도 나를 돌아보는 자연스러운 경험입니다. 그 어색함을 가만히 안아주고 숨을 고릅니다."
+    },
     { name: "부담스럽다", cat: "cat-anx", desc: "자신이 감당하기 어려운 무거운 책임이나 큰 기대를 요구받아 생기는 중압감", sit: "무리한 부탁을 받거나 책임이 무거울 때", body: "어깨와 목덜미가 묵직하고 가슴이 답답하게 압박됨", aff: "나는 내 한계를 존중하며 거절할 수 있습니다." },
     { name: "막막하다", cat: "cat-anx", desc: "해결의 실마리가 전혀 보이지 않고 의지할 곳도 없어 어찌할 바를 모르는 무력한 상태", sit: "진로 등 선택지가 보이지 않을 때", body: "눈앞이 흐릿한 기분과 함께 깊은 숨이 자주 나옴", aff: "한 걸음씩 나아갑니다. 길은 만들어집니다." },
     { name: "위축되다", cat: "cat-anx", desc: "비난이나 비교 등으로 인해 자신감을 잃고 마음이 조그맣게 오그라드는 상태", sit: "비난을 받거나 비교를 당할 때", body: "가슴을 웅크리게 되고 목소리가 기어들어 가듯 작아짐", aff: "나는 그 자체로 고유한 빛을 가진 존재입니다." },
@@ -971,10 +965,10 @@ function addToRecord(type, name, btn) {
     } else if (type === 'judgment_self') {
         targetId = 'step3_3';
         dataType = 'judgment';
-    } else if (type === 'needs_self') { // 추가된 부분: 나의 욕구
+    } else if (type === 'needs_self') {
         targetId = 'step4';
         dataType = 'needs';
-    } else if (type === 'needs_other') { // 추가된 부분: 상대의 욕구
+    } else if (type === 'needs_other') {
         targetId = 'step8';
         dataType = 'needs';
     }
@@ -1011,7 +1005,6 @@ function openModal(type, name) {
         html += `<span class="section-label">충족 시</span><div>${item.sat.map(s => `<span class="emotion-tag tag-sat">${s}</span>`).join('')}</div>
                  <span class="section-label">미충족 시</span><div>${item.unsat.map(s => `<span class="emotion-tag tag-unsat">${s}</span>`).join('')}</div>
                  <div class="action-box" style="margin-top:20px;">${item.action}</div>`;
-        // 수정된 부분: 버튼 2개 생성 및 addToRecord 인자 수정
         html += `<div style="display:flex; gap:10px; margin-top:25px;">
                     <button class="add-to-record-btn" style="background:var(--primary-blue); margin-top:0;" onclick="addToRecord('needs_self', '${item.name}', this)">＋ 나의 욕구 추가</button>
                     <button class="add-to-record-btn" style="background:var(--danger-red); margin-top:0;" onclick="addToRecord('needs_other', '${item.name}', this)">＋ 상대의 욕구 추가</button>
@@ -1031,7 +1024,6 @@ function openModal(type, name) {
     
     body.innerHTML = html; modal.style.display = 'flex'; document.body.style.overflow = 'hidden';
 }
-
 
 function closeModal(event) {
     if (event && event.target.id !== 'cardModal') return;
@@ -1221,7 +1213,6 @@ async function makeImage() {
                 doc.getElementById('adminPanel').style.display = 'none'; 
                 doc.getElementById('step9-container').style.display = 'none';
                 
-                // 이미지 공유 시 체크박스 숨김 처리
                 const toggleLabel = doc.getElementById('toggle-judgment-label');
                 if (toggleLabel) toggleLabel.style.display = 'none';
 
@@ -1311,14 +1302,12 @@ window.onload = function() {
     loadStep9Global();
     getEl("geminiApiKey")?.addEventListener("input", e => localStorage.setItem("gemini_api_key", e.target.value.trim()));
 
-// 🟢 새로고침 시 판단창(상대/나) 숨기기 상태 복구 (기본값이 숨기기)
     const hideJudgment = localStorage.getItem("mindApp_hide_judgment");
     const checkbox = getEl("toggle-judgment-checkbox");
     const container = getEl("judgment-fields-container");
     
-    // 명시적으로 '보이기(false)'로 설정한 적이 있을 때만 보여줍니다.
     if (hideJudgment === "false") {
-        if (checkbox) checkbox.checked = true;
+        if (checkbox) checkbox.checked = false;
         if (container) container.style.display = "block";
     } else {
         if (checkbox) checkbox.checked = true;
